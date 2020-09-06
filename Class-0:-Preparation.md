@@ -6,4 +6,4 @@
 1. Grouping
 
 ## Resources:
-[Product owner in a nutshell ](https://www.youtube.com/watch?v=502ILHjX9EE&t=156s)
+[Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE&t=156s)

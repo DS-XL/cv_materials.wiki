@@ -1,5 +1,5 @@
 # Preparation
-1. Write a report of your need-finding exercise and update to github
+1. Write a report of your need-finding and design alternative exercise and update to github
 2. Study the below contents:
 
 Please watch these two parts of the [Human-Computer Interaction Class](https://classroom.udacity.com/courses/ud400) class on Udacity.

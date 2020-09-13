@@ -2,10 +2,10 @@
 1. Write a report of your need-finding and design alternative exercise and update to github
 
 ```Content: 
-1. domain brainstorming (individual list, reasoning and group final decision)
-2. 3 need-finding approach. records and results of each.
-3. design alternative results using brainstorming. (individual list, reasoning and group final decision)
-4. conclusion and next step. 
+* domain brainstorming (individual list, reasoning and group final decision)
+* 3 need-finding approach. records and results of each.
+* design alternative results using brainstorming. (individual list, reasoning and group final decision)
+* conclusion and next step. 
 ```
 2. Study the below contents:
 

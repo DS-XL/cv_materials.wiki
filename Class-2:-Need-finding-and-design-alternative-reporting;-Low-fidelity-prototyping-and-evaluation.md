@@ -7,6 +7,9 @@
 * design alternative results using brainstorming. (individual list, reasoning and group final decision)
 * conclusion and next step. 
 ```
+
+[An example of my past reports](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-e5402a584a9?sk=5c6be2686bc1f9dd9fa65021e7a7dcbb)
+
 2. Study the below contents:
 
 Please watch these two parts of the [Human-Computer Interaction Class](https://classroom.udacity.com/courses/ud400) class on Udacity.

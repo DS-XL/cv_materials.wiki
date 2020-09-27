@@ -5,3 +5,6 @@
 [An example of my past report - need-finding planning](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-planning-6ee79b5d7079?sk=3ac080f7c44752d6a8b0e15b6c4e3fd5)
 
 [An example of my past reports - need-finding results](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-e5402a584a9?sk=5c6be2686bc1f9dd9fa65021e7a7dcbb)
+
+[An example of my past report - Brainstorming and Prototyping ](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-brainstorming-solution-design-and-prototyping-815646ad15ec?sk=d7c02fb9c318457bec11cc0b69eb7ce3)
+

@@ -8,3 +8,4 @@
 
 [An example of my past report - Brainstorming and Prototyping ](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-brainstorming-solution-design-and-prototyping-815646ad15ec?sk=d7c02fb9c318457bec11cc0b69eb7ce3)
 
+[Design Thinking for Data Scientists — Prototype Evaluation Planning](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-prototype-evaluation-planning-d1734980a4a9?sk=2f92a3f2bb05aaa45aefd8588e2ced1b)

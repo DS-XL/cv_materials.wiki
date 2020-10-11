@@ -10,6 +10,9 @@ Upload your data to the shared folder.
 ## Python as an OOP
 [Python3 for object-oriented programming](https://realpython.com/python3-object-oriented-programming/)
 
+## Test-driven development
+[Test-driven development intro](http://www.agiledata.org/essays/tdd.html)
+
 ## How to do code flow design?
 #### Tara's code design example:
 ![image](https://user-images.githubusercontent.com/66924446/95670861-32110000-0b56-11eb-8eea-42f74f9dde8c.png)

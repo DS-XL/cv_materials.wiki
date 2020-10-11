@@ -3,9 +3,12 @@ Be ready with your data.
 Upload your data to the shared folder. 
 
 # Class Content
-* Test-driven development - Sean
+* Pytest - Sean
 * Function and Class - Sean
 * Code design - Tara
+
+## Python as an OOP
+[Python3 for object-oriented programming](https://realpython.com/python3-object-oriented-programming/)
 
 ## How to do code flow design?
 #### Tara's code design example:
